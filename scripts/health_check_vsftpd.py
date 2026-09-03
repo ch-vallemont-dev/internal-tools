@@ -5,7 +5,7 @@ import sys
 
 HOST = "10.0.0.208"
 PORT = 21
-TIMEOUT = 5
+TIMEOUT = 8
 
 
 def main() -> int:
