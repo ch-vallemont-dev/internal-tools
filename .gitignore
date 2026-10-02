@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets / sauvegardes — ne JAMAIS commiter
+backup/
+*.enc
+*.key
+*.pem
