@@ -15,6 +15,8 @@ def main() -> int:
     DST.mkdir(parents=True, exist_ok=True)
     count = 0
     for csv_path in SRC.glob("*.csv"):
+        if csv_path.stat().st_size == 0:
+            continue
         dst = DST / csv_path.name
         shutil.copy2(csv_path, dst)
         count += 1
