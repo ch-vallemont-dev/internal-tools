@@ -17,7 +17,7 @@ région puissent réutiliser nos outils.
 ## Contenu
 
 - `scripts/health_check_vsftpd.py` — sonde le vsftpd interne
-- `scripts/rotate_logs.sh` — rotation quotidienne des logs
+- `scripts/rotate_logs.sh` — rotation journaliere des logs
 - `scripts/csv_sync.py` — synchro des exports CSV patients
 
 ## Licence
